@@ -107,4 +107,4 @@ Designed, iteratively prototyped, assembled and test-fitted by me, with CAD mode
 
 ## License
 
-[CC BY 4.0](LICENSE). You're free to share and adapt it, including commercially, as long as you give attribution.
+[CC BY-SA 4.0](LICENSE). You're free to share and adapt it, including commercially, as long as you give attribution and release your adaptations under the same license.
